@@ -1,0 +1,20 @@
+{
+  "name": "clinical_cad",
+  "package": "clinical-cad",
+  "version": "1.0.0",
+  "title": "مكتبة clinical_cad — مكتبة clinical_cad للغة APL للغة APL",
+  "description": "مكتبة clinical_cad للغة APL. كلمات عربية للغة APL تلف حزمة clinical_cad.",
+  "entry": "clinical_cad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clinical-cad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clinical_cad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clinical_cad"
+}
